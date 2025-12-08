@@ -6,7 +6,9 @@ Here, you can explore my work, projects, skills, and the journey that drives me 
 
 
 🖼️ **Screenshots**
-<img width="1552" height="925" alt="Screenshot 2025-11-23 at 11 20 58 PM" src="https://github.com/user-attachments/assets/1799cc53-360f-432c-aa6e-9f736fd03b4f" />
+
+![Pi7_GIF_CMP (1)](https://github.com/user-attachments/assets/73a4b40b-fc20-4f5c-bdef-6643e3b78cfd)
+
 <img width="1552" height="925" alt="Screenshot 2025-11-23 at 11 21 12 PM" src="https://github.com/user-attachments/assets/b7319424-a6d1-498d-80b8-85cfdc30ff57" />
 ---
 
