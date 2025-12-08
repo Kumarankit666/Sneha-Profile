@@ -55,11 +55,7 @@ npm start or npm run dev or npx serve dist
 npm run build
 ```
 
-<<<<<<< HEAD
 Now open [http://localhost:3000]or http://localhost:5173/ (http://localhost:3000) in your browser 🚀
-=======
-Now open 'localhost' in your browser 🚀
->>>>>>> d0fc32645618601e3de21b2fac03b180b225c39f
 
 ---
 
@@ -68,11 +64,7 @@ Now open 'localhost' in your browser 🚀
 If you’d like to collaborate or just say hi 👋, feel free to reach out!
 
 * 📧 **Email:** [info@santoshkr.in](mailto:info@santoshkr.in)
-<<<<<<< HEAD
 * 💼 **LinkedIn:** [linkedin.com/in/c7b293](https://www.linkedin.com/in/santoshkrsah/)
-=======
-* 💼 **LinkedIn:** [linkedin.com/santosh](https://www.linkedin.com/in/santoshkrsah/)
->>>>>>> d0fc32645618601e3de21b2fac03b180b225c39f
 
 ---
 
