@@ -53,16 +53,16 @@ export default function Resume() {
         >
           <div>
             <h3 style={{ fontSize: 24, color: "#00b4ff", marginBottom: 4 }}>
-              👨‍💻 SANTOSH KUMAR SAH
+              👨‍💻 SNEHA SINGH
             </h3>
             <p style={{ margintop: 10, fontSize: 15, color: "#ccc" }}>
-              B.Tech — Electronics & Communication | Chaibasa engineering college
+              B.Tech — CSE | AC Patil Engineering College
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
-              📍 Your_Address
+              📍 Mumbai, Maharashtra,India
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
-              ✉️ Your_email.in | 📞 +91 Your_No
+              ✉️ mail.sneha028@gmail.com | 📞 +91 9876543210
             </p>
           </div>
 
@@ -80,10 +80,10 @@ export default function Resume() {
           >
             <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
             <p style={{ marginTop: 6, color: "#ccc" }}>
-              4th-year B.Tech AI student experienced in ML, DL, and computer vision.
-              Skilled in Python, TensorFlow, PyTorch, and Scikit-learn. Passionate about
-              building impactful AI systems and seeking opportunities to contribute to
-              real-world AI projects.
+              4th Year B.Tech student skilled in Python and React.js, with hands-on experience in designing.
+              and developing scalable web applications Motivated by solving real-world problems
+              through clean code, smart architecture, and continuous learning. Actively looking to apply
+              my skills in professional projects and grow as a full-stack developer.
             </p>
           </motion.div>
         </motion.div>
@@ -106,15 +106,15 @@ export default function Resume() {
           </h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
             <li>
-              <strong>B.Tech in Electronics and Communication</strong> — Chaibasa engineering college, 2018–2021 <br />
-              <span style={{ color: "#aaa" }}>Percentage: 72.53%</span>
+              <strong>B.Tech in Computer Science & Engineering</strong> — AC Patil Engineering College, 2012–2026 <br />
+              <span style={{ color: "#aaa" }}>Percentage: 100%</span>
             </li>
             <li style={{ marginTop: 8 }}>
-              <strong>Diploma in Electronics and Communication Engineering</strong> — Govt polytechnic college kharsawan,Jamshedpur, 2014-2017<br />
+              <strong>Intermediate</strong> — College Name, 2020-2022<br />
               <span style={{ color: "#aaa" }}>Percentage: 72.51%</span>
             </li>
             <li style={{ marginTop: 8 }}>
-              <strong>10th Board — +2 School</strong> (JAC Board, 2012)
+              <strong>10th Board — School Name</strong> (Board, 2019)
               <br />
               <span style={{ color: "#aaa" }}>Percentage: 85%</span>
             </li>
@@ -130,10 +130,9 @@ export default function Resume() {
         >
           <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>💼 Projects</h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
-            <li>1️⃣ E-Banking Automation| Maven | Software Testing & Automation</li>
-            <li>2️⃣ DocuChat: Document Q&A Chatbot (Gemini API)</li>
-            <li>3️⃣ Indian Sign Language Interpreter (In Progress)</li>
-            <li>4️⃣ Mental Health Analyzer</li>
+            <li>1️⃣ Talent Link: Freelancing Web Application using React.js, Django & SQL</li>
+            <li>2️⃣ Indian Sign Language Web Application using React.js, Django & SQL</li>
+            
           </ul>
         </motion.div>
 
@@ -148,21 +147,9 @@ export default function Resume() {
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
             {[
               "Python",
-              "C",
-              "C++",
-              "Java",
-              "TensorFlow",
-              "PyTorch",
-              "Scikit-learn",
-              "OpenCV",
-              "YOLO",
-              "Streamlit",
               "React",
               "MySQL",
-              "MongoDB",
               "Git",
-              "NLP",
-              "Explainable AI (XAI)",
               "Problem Solving",
               "Teamwork",
               "Adaptability",
@@ -196,9 +183,9 @@ export default function Resume() {
           }}
         >
           {[
-            { name: "🏆 LeetCode", link: "https://leetcode.com/u/Kunj_2803-1/" },
-            { name: "💻 GitHub", link: "https://github.com/santoshkrsah/" },
-            { name: "💼 LinkedIn", link: "https://www.linkedin.com/in/santoshkrsah/" },
+            /*{ name: "🏆 LeetCode", link: "https://leetcode.com/u/Kunj_2803-1/" },*/
+            { name: "💻 GitHub", link: "https://github.com/snehaa028" },
+            { name: "💼 LinkedIn", link: "https://www.linkedin.com/in/sneha-singh-8971a2321/" },
           ].map((site) => (
             <motion.a
               key={site.name}
@@ -231,8 +218,8 @@ export default function Resume() {
           }}
         >
           <iframe
-            src="/SANTOSH-QA-RESUME.pdf"
-            title="Santosh Kumar Resume"
+            src="/RESUME.pdf"
+            title="Sneha Singh"
             style={{
               width: "100%",
               height: "650px",
@@ -244,7 +231,7 @@ export default function Resume() {
 
         {/* Download Button */}
         <motion.a
-          href="/SANTOSH-QA-RESUME.pdf"
+          href="/RESUME.pdf"
           download
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}

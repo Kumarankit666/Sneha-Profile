@@ -5,50 +5,28 @@ import { motion, AnimatePresence } from "framer-motion";
 const CERTS = {
   tech: [
     {
-      title: "Google Digital Unlocked",
+      title: "Tital",
       org: "Google",
       date: "2021",
-      img: "/certs/Google-Certificate.webp",
-      link: "/certs/flipkart.jpg",
+      img: "/certs/",
+      link: "/certs/",
     },
     {
-      title: "Cyber Security",
-      org: "IIRS-ISRO",
+      title: "",
+      org: "",
       date: "2025",
-      img: "/certs/ISRO-Cyber-Security.webp",
-      link: "/certs/hack2skill.png",
+      img: "/certs/",
+      link: "/certs/",
     },
     {
-      title: "Elements of AI",
-      org: "University of Helsinki",
+      title: "",
+      org: "",
       date: "2020",
-      img: "/certs/Elements-of-AI.webp",
-      link: "/certs/adira.png",
+      img: "/certs/",
+      link: "/certs/",
     },
   ],
-  other: [
-    {
-      title: "Global Navigation Satellite System",
-      org: "ISRO-IIRS",
-      date: "2021",
-      img: "/certs/Global-Navigation-Satellite-System.webp",
-      link: "/certs/codathon.png",
-    },
-    {
-      title: "Tricentis Tosca Fundamentals − Automating web application testing (AS1)",
-      org: "SCET tech fest",
-      date: "2024",
-      img: "/certs/Toscca-AS1.webp",
-      link: "/certs/bugbuzz.png",
-    },
-    {
-      title: "Tricentis Tosca Fundamentals − Optimizing test automation with centralized test data (AS2)",
-      org: "SCET",
-      date: "2024",
-      img: "/certs/Toscca-AS2.webp",
-      link: "/certs/dataloom.png",
-    },
-  ],
+  
 };
 
 export default function Certificates() {
@@ -65,7 +43,7 @@ export default function Certificates() {
 
         {/* Tabs */}
         <div style={{ display: "flex", gap: 10, marginTop: 16 }}>
-          {["tech", "other"].map((t) => (
+          {["tech",].map((t) => (
             <button
               key={t}
               onClick={() => setTab(t)}

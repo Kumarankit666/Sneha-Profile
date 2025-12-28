@@ -4,7 +4,7 @@ import "../CSS/Home.css"
 import '../index.css' 
 
 // 🖼️ Import Assets
-import photo from '../../public/photo.gif'
+import photo from '../../public/photo.png'
 import githubLogo from '../../public/github.png'
 import linkedinLogo from '../../public/linkedin.png'
 import gmailLogo from '../../public/gmail.png'
@@ -15,20 +15,17 @@ import facebookLogo from '../../public/facebook.png'
 export default function Home() {
   const professions = [
     'AI Enthusiast',
-    'SDET Professional',
     "Deep Learning Expert",
-    'QA Automation Engineer',
     'Developer',
-    'Certified TOSCA',
   ]
 
   const quickLinks = [
-    { img: githubLogo, title: 'GitHub', link: 'https://github.com/santoshkrsah/' },
-    { img: linkedinLogo, title: 'LinkedIn', link: 'https://www.linkedin.com/in/santoshkrsah/' },
-    { img: gmailLogo, title: 'Email', link: 'mailto:your_email.in' },
-    { img: whatsappLogo, title: 'WhatsApp', link: 'https://wa.me/+91Your_No' },
-    { img: instagramLogo, title: 'Instagram', link: 'https://www.instagram.com/foto_shade/' },
-    { img: facebookLogo, title: 'Facebook', link: 'https://www.facebook.com/' },
+    { img: githubLogo, title: 'GitHub', link: 'https://github.com/snehaa028' },
+    { img: linkedinLogo, title: 'LinkedIn', link: 'https://www.linkedin.com/in/sneha-singh-8971a2321/' },
+    { img: gmailLogo, title: 'Email', link: 'mailto:mail.sneha028@gmail.comn' },
+    /*{ img: whatsappLogo, title: 'WhatsApp', link: 'https://wa.me/+91Your_No' },*/
+    { img: instagramLogo, title: 'Instagram', link: 'https://www.instagram.com/snehaaaaa28__/' },
+    /*{ img: facebookLogo, title: 'Facebook', link: 'https://www.facebook.com/' },*/
   ]
 
   return (
@@ -36,7 +33,7 @@ export default function Home() {
       {/* Typing Effect Styles - Kept inline for specific animation steps */}
       <style>
         {`
-          @keyframes typing { from { width: 0; } to { width: 100%; } }
+          @keyframes typing { from { width: 0; } to { width: 31ch; } }
           @keyframes blink { 50% { border-color: transparent; } }
         `}
       </style>
@@ -62,7 +59,7 @@ export default function Home() {
           >
             <motion.img
               src={photo}
-              alt="Santosh Kumar"
+              alt="Sneha Singh"
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 1 }}
@@ -85,13 +82,13 @@ export default function Home() {
               transition={{ duration: 4, repeat: Infinity, ease: 'linear' }}
               className="home-name"
             >
-              Santosh Kumar
+              Sneha Singh
             </motion.span>
           </h1>
 
           {/* Typing Animated Text */}
           <p className="typing-effect">
-            Software Development Engineering in Test | SDET Professional | Ex-ISRO Intern
+            Full Stack Developer || Ex-Infosys Intern
           </p>
 
           {/* Profession Tags */}
@@ -111,9 +108,9 @@ export default function Home() {
           {/* Info Cards */}
           <motion.div className="info-cards">
             {[
-              { label: '📍 Location', value: 'your_address' },
-              { label: '💼 Expertise', value: 'your_exp' },
-              { label: '📧 Contact', value: 'your_email.in' },
+              { label: '📍 Location', value: 'Mumbai, Maharashtra,India' },
+              { label: '💼 Expertise', value: 'Full Stack Developer' },
+              { label: '📧 Contact', value: 'mail.sneha028@gmail.com' },
             ].map((info, i) => (
               <motion.div 
                 key={i} 

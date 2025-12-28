@@ -4,26 +4,19 @@ import { Github, ExternalLink } from 'lucide-react'
 
 const PROJECTS = [
   {
-    title: '🩺 Mammogram Malignancy Detector',
-    desc: 'Hybrid CNN + YOLOv8 ensemble for full-image breast cancer detection with ROI preprocessing and sliding-window inference.',
-    ss: '/mamo.png',
-    tech: ['TensorFlow', 'Keras', 'OpenCV', 'YOLOv8'],
-    live: '#',
-    code: 'Your project link here'
+    title: '💼 Talent Link',
+    desc: 'A modern, responsive freelancing platform built with React and Django, connecting clients and freelancers with an intuitive UI, seamless project posting, proposals, and secure authentication.',
+    ss: '/portfolio.jpg',
+    tech: ['React', 'Django', 'Tailwind CSS'],
+    live: 'https://talentlinkinfy.vercel.app/',
+    code: '#'
   },
+  
   {
-  title: '🧠 Mental Health Analyzer',
-  desc: 'NLP-based system that analyzes user text to detect signs of anxiety, stress, and depression using sentiment analysis and transformer models.',
-  ss: '/mentalhealth.jpg',
-  tech: ['Python', 'Transformers', 'NLTK', 'scikit-learn'],
-  live: 'Your project link here',
-  code: 'your project link here'
-  },
-  {
-    title: '🤖 Indian Sign Language Interpreter',
-    desc: 'Real-time gesture recognition and translation using Mediapipe + TensorFlow, enabling live sign-to-text interpretation.',
+    title: '🤖 Indian Sign Language',
+    desc: 'Indian Sign Language recognition platform built using machine learning and computer vision, enabling real-time gesture translation, accessibility, inclusive communication, awareness, and social integration.',
     ss: '/ISL.png',
-    tech: ['Mediapipe', 'TensorFlow', 'React', 'Flask'],
+    tech: ['React', 'Django', 'Tailwind CSS', 'MySQL'],
     live: '#',
     code: 'Your project link here'
   },
@@ -31,26 +24,10 @@ const PROJECTS = [
   title: '💼 Portfolio Website',
   desc: 'A modern and responsive portfolio built with React and Framer Motion, showcasing projects, skills, and achievements with smooth animations and interactive UI.',
   ss: '/portfolio.jpg',
-  tech: ['React', 'Framer Motion', 'Tailwind CSS'],
+  tech: ['React', 'Tailwind CSS'],
   live: '#',
-  code: 'Your project link here'
+  code: '#'
   },
-  {
-    title: '💬 DocuChat – Gemini AI Chatbot',
-    desc: 'An intelligent document interaction app powered by Gemini API that understands and answers queries from uploaded PDFs.',
-    ss: '/Docuchat.png',
-    tech: ['Gemini API', 'LangChain', 'Python', 'Streamlit'],
-    live: 'Your project link here',
-    code: 'Your project link here'
-  },
-  {
-    title: '📊 ProfileX – Data Profiler',
-    desc: 'Smart data profiling and preprocessing web app for CSV datasets — feature summary, missing value handling, and visualization.',
-    ss: '/ProfileX.png',
-    tech: ['Streamlit', 'Pandas', 'Plotly'],
-    live: 'Your project link here',
-    code: 'Your project link here'
-  }
   
 ]
 
@@ -73,7 +50,7 @@ export default function Projects() {
           🚀 Projects
         </motion.h2>
         <p className="text-gray-400 mb-10">
-          A collection of my major works — blending research, AI innovation.
+          A collection of my major works — blending research.
         </p>
 
         <div className="projects-grid" style={{ display: 'grid', gap: 24, gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))' }}>

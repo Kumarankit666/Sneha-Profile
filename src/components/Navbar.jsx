@@ -8,7 +8,7 @@ const links = [
   { label: "Gallery", to: "/gallery" },
   { label: "Skills", to: "/skills" },
   { label: "Certificates", to: "/certificates" },
-  { label: "Blog", to: "/blog" },
+  /*{ label: "Blog", to: "/blog" },*/
   { label: "Resume", to: "/resume" },
   { label: "About Me", to: "/about" },
   { label: "Contact", to: "/contact" },
@@ -64,12 +64,12 @@ export default function Navbar() {
               color: "var(--accent)",
             }}
           >
-            SK
+            SS
           </motion.div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <h1 style={{ margin: 0, fontSize: 14 }}>SANTOSH KUMAR</h1>
+            <h1 style={{ margin: 0, fontSize: 14 }}>SNEHA SINGH</h1>
             <div style={{ fontSize: 12, color: "var(--muted)" }}>
-              SDET • QA Engineer 
+              Full STack Developer 
             </div>
           </div>
         </div>

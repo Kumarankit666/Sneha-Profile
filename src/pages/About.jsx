@@ -56,9 +56,8 @@ const AboutMe = () => {
             marginBottom: "1rem",
           }}
         >
-          Hi, I’m <strong>Santosh Kumar</strong> — an aspiring{" "}
-          <strong>Full Stack QA Engineer</strong> and{" "}
-          <strong>SDET Profectional</strong> who loves turning ideas
+          Hi, I’m <strong>Sneha SIngh</strong> — a passionate{" "}
+          who loves turning ideas
           into automation intelligent systems. I’m deeply fascinated by how data and
           algorithms can shape the future of healthcare, automation, and
           creativity in technology.
@@ -73,8 +72,7 @@ const AboutMe = () => {
         </p>
 
         <p>
-            B.Tech in Electronics and Communication Engineering student with hands-on experience in "IoT-Based Smart Home" Projects and  Work on Arduino UNO Microcontroller with Node MCU EPS8622 and HC-SR501 PIR Motion Sensor. Seeking opportunities to apply skills and contribute to
-            impactful AI solutions.
+            B.Tech in Computer Science & Engineering student 
         </p>
 
         {/* --- Education Section --- */}
@@ -131,7 +129,7 @@ const AboutMe = () => {
                     fontSize: "1.25rem",
                   }}
                 >
-                  B.Tech in Electronics and Communication Engineering
+                  B.Tech in Computer Science & Engineering
                 </h4>
                 <p
                   style={{
@@ -139,13 +137,13 @@ const AboutMe = () => {
                     marginBottom: "0.2rem",
                   }}
                 >
-                  <strong>KU (Kolhan University)</strong> — Chaibasa Engineering College,, India
+                  <strong>MU (University Of Mumbai)</strong> — AC Patil College Of Engineering, India
                   
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>
-                  Percentage: 72.53%
+                  Percentage: 100%
                 </p>
-                <p style={{ color: "rgba(255,255,255,0.7)" }}>2018 – 2021</p>
+                <p style={{ color: "rgba(255,255,255,0.7)" }}>2022 – 2026</p>
               </div>
             </motion.div>
 
@@ -176,7 +174,7 @@ const AboutMe = () => {
                     fontSize: "1.25rem",
                   }}
                 >
-                 Diploma in Electronics and Communication Engineering 
+                 Intermediate 
                 </h4>
                 <p
                   style={{
@@ -184,12 +182,12 @@ const AboutMe = () => {
                     marginBottom: "0.2rem",
                   }}
                 >
-                  <strong>S.B.T.E.J</strong> — Govt polytechnic college kharsawan,Jamshedpur
+                  <strong>University</strong> — College Name
                                   </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>
-                  State Board | Percentage: 72.51%
+                  Board | Percentage: 100%
                 </p>
-                <p style={{ color: "rgba(255,255,255,0.7)" }}>Completed in 2017</p>
+                <p style={{ color: "rgba(255,255,255,0.7)" }}>Completed in 2022</p>
               </div>
             </motion.div>
 
@@ -228,11 +226,11 @@ const AboutMe = () => {
                     marginBottom: "0.2rem",
                   }}
                 >
-                  <strong>+2 School High School</strong> — Jharkhand,
+                  <strong>School Name</strong> — State,
                   India
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>
-                  JAC Board | Percentage: 61.2%
+                   Board | Percentage: 100%
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>Completed in 2012</p>
               </div>

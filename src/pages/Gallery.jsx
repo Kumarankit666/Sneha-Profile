@@ -7,43 +7,17 @@ const IMAGES = {
   personal: [
     {
       id: 1,
-      caption: "Breathing in the stillness of a fog-kissed forest. 🌲",
-      photos: ["/gallery/digha.jpg", "/gallery/SeaBeach.jpg"],
+      caption: "🌲",
+      photos: ["/gallery/123.png", "/gallery/12.png"],
     },
     {
       id: 2,
       caption:
-        "Weekend getaway to clear my head 🌄 Sometimes inspiration strikes when you’re away from the screen.",
-      photos: ["/gallery/workplace.jpg", "/gallery/workplace2.jpg"],
+        "🌲",
+      photos: ["/gallery/1234.png", "/gallery/photo.png"],
     },
   ],
-  projects: [
-    {
-      id: 1,
-      caption:
-        "It’s an AI-powered tool that understands what someone might be feeling based on their words.",
-      photos: ["/gallery/m.png", "/gallery/m2.jpeg"],
-    },
-    
-    {
-      id: 1,
-      caption:
-        "📂ProfileX - Smart Data Profiler + Preprocessor",
-      photos: ["/gallery/profilex.jpeg", "/gallery/profilex2.jpeg","/gallery/profilex3.jpeg", "/gallery/profilex4.jpeg"],
-    },
-  ],
-  achievements: [
-    {
-      id: 1,
-      caption: "Solved 1000 LeetCode questions 🏆!",
-      photos: ["/gallery/leet.jpeg"],
-    },
-    {
-      id: 2,
-      caption: "Technical Lead at SCET AI Club 🤖",
-      photos: ["/gallery/techlead.png"],
-    },
-  ],
+  
 };
 
 // ✨ Animation Variants
@@ -115,7 +89,7 @@ export default function Gallery() {
 
       {/* 🧭 Tabs */}
       <motion.div className="tab-buttons" variants={childVariants}>
-        {["personal", "projects", "achievements"].map((type) => (
+        {["personal"].map((type) => (
           <motion.button
             key={type}
             className={`tab ${tab === type ? "active" : ""}`}

@@ -67,12 +67,12 @@ export default function Contact() {
   };
 
   const quickLinks = [
-    { img: githubLogo, title: "GitHub", link: "https://github.com/santoshkrsah/" },
-    { img: linkedinLogo, title: "LinkedIn", link: "https://www.linkedin.com/in/santoshkrsah/" },
-    { img: gmailLogo, title: "Email", link: "mailto:your_email.in" },
-    { img: whatsappLogo, title: "WhatsApp", link: "https://wa.me/+91your_no" },
-    { img: instagramLogo, title: "Instagram", link: "https://www.instagram.com/foto_shade/" },
-    { img: facebookLogo, title: "Facebook", link: "https://www.facebook.com/" },
+    { img: githubLogo, title: "GitHub", link: "https://github.com/snehaa028" },
+    { img: linkedinLogo, title: "LinkedIn", link: "https://www.linkedin.com/in/sneha-singh-8971a2321/" },
+    { img: gmailLogo, title: "Email", link: "mailto:mailto:mail.sneha028@gmail.com" },
+    /*{ img: whatsappLogo, title: "WhatsApp", link: "https://wa.me/+91your_no" },*/
+    { img: instagramLogo, title: "Instagram", link: "https://www.instagram.com/snehaaaaa28__/" },
+    /*{ img: facebookLogo, title: "Facebook", link: "https://www.facebook.com/" },*/
   ];
 
   return (
