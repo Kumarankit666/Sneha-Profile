@@ -72,7 +72,7 @@ const AboutMe = () => {
         </p>
 
         <p>
-            B.Tech in Computer Science & Engineering student 
+           BE in Computer Science & Engineering student 
         </p>
 
         {/* --- Education Section --- */}
@@ -129,7 +129,7 @@ const AboutMe = () => {
                     fontSize: "1.25rem",
                   }}
                 >
-                  B.Tech in Computer Science & Engineering
+                  BE in Computer Science & Engineering
                 </h4>
                 <p
                   style={{
@@ -141,7 +141,7 @@ const AboutMe = () => {
                   
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>
-                  Percentage: 100%
+                  Percentage: Pursuing
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>2022 – 2026</p>
               </div>
@@ -182,10 +182,10 @@ const AboutMe = () => {
                     marginBottom: "0.2rem",
                   }}
                 >
-                  <strong>University</strong> — College Name
+                  <strong>K V ONGC PANVEL</strong>
                                   </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>
-                  Board | Percentage: 100%
+                  Percentage: 75.2%
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>Completed in 2022</p>
               </div>
@@ -226,13 +226,13 @@ const AboutMe = () => {
                     marginBottom: "0.2rem",
                   }}
                 >
-                  <strong>School Name</strong> — State,
+                  <strong>K V ONGC PANVEL</strong> — Maharashtra,
                   India
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.7)" }}>
-                   Board | Percentage: 100%
+                   Percentage: 88%
                 </p>
-                <p style={{ color: "rgba(255,255,255,0.7)" }}>Completed in 2012</p>
+                <p style={{ color: "rgba(255,255,255,0.7)" }}>Completed in 2020</p>
               </div>
             </motion.div>
           </div>

@@ -62,7 +62,7 @@ export default function Resume() {
               📍 Mumbai, Maharashtra,India
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
-              ✉️ mail.sneha028@gmail.com | 📞 +91 9876543210
+              ✉️ mail.sneha028@gmail.com 
             </p>
           </div>
 
@@ -106,17 +106,17 @@ export default function Resume() {
           </h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
             <li>
-              <strong>B.Tech in Computer Science & Engineering</strong> — AC Patil Engineering College, 2012–2026 <br />
-              <span style={{ color: "#aaa" }}>Percentage: 100%</span>
+              <strong>BE in Computer Science & Engineering</strong> — AC Patil Engineering College, 2022–2026 <br />
+              <span style={{ color: "#aaa" }}>Pursuing</span>
             </li>
             <li style={{ marginTop: 8 }}>
-              <strong>Intermediate</strong> — College Name, 2020-2022<br />
-              <span style={{ color: "#aaa" }}>Percentage: 72.51%</span>
+              <strong>Intermediate</strong> — K V ONGC PANVEL, 2020-2022<br />
+              <span style={{ color: "#aaa" }}>Percentage: 75.2%</span>
             </li>
             <li style={{ marginTop: 8 }}>
-              <strong>10th Board — School Name</strong> (Board, 2019)
+              <strong>10th Board — K V ONGC PANVEL</strong>, 2020
               <br />
-              <span style={{ color: "#aaa" }}>Percentage: 85%</span>
+              <span style={{ color: "#aaa" }}>Percentage: 88%</span>
             </li>
           </ul>
         </motion.div>

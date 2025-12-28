@@ -17,8 +17,8 @@ const PROJECTS = [
     desc: 'Indian Sign Language recognition platform built using machine learning and computer vision, enabling real-time gesture translation, accessibility, inclusive communication, awareness, and social integration.',
     ss: '/ISL.png',
     tech: ['React', 'Django', 'Tailwind CSS', 'MySQL'],
-    live: '#',
-    code: 'Your project link here'
+    live: 'https://divinedevopssih.netlify.app/',
+    code: 'https://divinedevopssih.netlify.app/'
   },
   {
   title: '💼 Portfolio Website',
