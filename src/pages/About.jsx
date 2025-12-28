@@ -56,7 +56,7 @@ const AboutMe = () => {
             marginBottom: "1rem",
           }}
         >
-          Hi, I’m <strong>Sneha SIngh</strong> — a passionate{" "}
+          Hi, I’m <strong>Sneha Singh</strong> — a passionate{" "}
           who loves turning ideas
           into automation intelligent systems. I’m deeply fascinated by how data and
           algorithms can shape the future of healthcare, automation, and

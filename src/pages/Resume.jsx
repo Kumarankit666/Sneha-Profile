@@ -56,7 +56,7 @@ export default function Resume() {
               👨‍💻 SNEHA SINGH
             </h3>
             <p style={{ margintop: 10, fontSize: 15, color: "#ccc" }}>
-              B.Tech — CSE | AC Patil Engineering College
+              BE — CSE | AC Patil Engineering College
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
               📍 Mumbai, Maharashtra,India
@@ -80,7 +80,7 @@ export default function Resume() {
           >
             <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
             <p style={{ marginTop: 6, color: "#ccc" }}>
-              4th Year B.Tech student skilled in Python and React.js, with hands-on experience in designing.
+              4th Year BE student skilled in Python and React.js, with hands-on experience in designing.
               and developing scalable web applications Motivated by solving real-world problems
               through clean code, smart architecture, and continuous learning. Actively looking to apply
               my skills in professional projects and grow as a full-stack developer.
